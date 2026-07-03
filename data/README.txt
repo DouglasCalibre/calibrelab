@@ -1,0 +1,1 @@
+Aqui futuramente entram arquivos JSON de aniversariantes, comunicados e indicadores.
